@@ -1,5 +1,3 @@
-Welcome to the guaiba-raid wiki!
-
 River Raid Atari:  
 https://www.youtube.com/watch?v=pmPjsBDN9Xw
 
