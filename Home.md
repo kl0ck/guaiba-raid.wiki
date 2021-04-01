@@ -1,7 +1,7 @@
-River Raid Atari:  
+River Raid Atari  
 https://www.youtube.com/watch?v=pmPjsBDN9Xw  
 
-River Raid MSX:  
+River Raid MSX  
 https://www.youtube.com/watch?v=L779ww2ANKo  
 
 Lesson: Full-Screen Exclusive Mode API  
