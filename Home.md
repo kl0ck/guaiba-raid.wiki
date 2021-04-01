@@ -1,8 +1,8 @@
 River Raid Atari:  
-https://www.youtube.com/watch?v=pmPjsBDN9Xw
+https://www.youtube.com/watch?v=pmPjsBDN9Xw  
 
 River Raid MSX:  
-https://www.youtube.com/watch?v=L779ww2ANKo
+https://www.youtube.com/watch?v=L779ww2ANKo  
 
-Lesson: Full-Screen Exclusive Mode API
-https://docs.oracle.com/javase/tutorial/extra/fullscreen/index.html
+Lesson: Full-Screen Exclusive Mode API  
+https://docs.oracle.com/javase/tutorial/extra/fullscreen/index.html  
