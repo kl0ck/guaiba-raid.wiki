@@ -6,3 +6,6 @@ https://www.youtube.com/watch?v=L779ww2ANKo
 
 Lesson: Full-Screen Exclusive Mode API  
 https://docs.oracle.com/javase/tutorial/extra/fullscreen/index.html  
+
+Graphics Performance Improvements  
+https://www.oracle.com/java/technologies/graphics-performance-improvements.html  
