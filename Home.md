@@ -9,3 +9,6 @@ https://docs.oracle.com/javase/tutorial/extra/fullscreen/index.html
 
 Graphics Performance Improvements  
 https://www.oracle.com/java/technologies/graphics-performance-improvements.html  
+
+Active Rendering using Only Swing  
+https://stackoverflow.com/questions/28986963/active-rendering-using-only-swing  
