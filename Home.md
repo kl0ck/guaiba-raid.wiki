@@ -16,5 +16,8 @@ https://www.oracle.com/java/technologies/graphics-performance-improvements.html
 Active Rendering using Only Swing  
 https://stackoverflow.com/questions/28986963/active-rendering-using-only-swing  
 
+BufferStrategy  
+https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferStrategy.html  
+
 libGDX  
 https://libgdx.com/  
