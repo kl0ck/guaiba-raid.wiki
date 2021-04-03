@@ -21,6 +21,8 @@ https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferStrategy.html
 
 https://stackoverflow.com/questions/35979697/java-basic-2d-game-animation-stutter  
 
+https://gamedev.stackexchange.com/questions/140351/java-why-does-my-game-loop-stutter-randomly  
+
 https://stackoverflow.com/questions/43879256/how-can-i-make-a-smooth-animation-in-java-instead-of-a-stuttering  
 
 libGDX  
