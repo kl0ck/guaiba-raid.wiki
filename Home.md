@@ -19,5 +19,7 @@ https://stackoverflow.com/questions/28986963/active-rendering-using-only-swing
 BufferStrategy  
 https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferStrategy.html  
 
+https://stackoverflow.com/questions/43879256/how-can-i-make-a-smooth-animation-in-java-instead-of-a-stuttering  
+
 libGDX  
 https://libgdx.com/  
