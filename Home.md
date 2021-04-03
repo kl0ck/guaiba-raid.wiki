@@ -19,6 +19,8 @@ https://stackoverflow.com/questions/28986963/active-rendering-using-only-swing
 BufferStrategy  
 https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferStrategy.html  
 
+https://www.dreamincode.net/forums/topic/113451-java-game-actually-the-most-efficient-way-to-repaint/  
+
 https://stackoverflow.com/questions/35979697/java-basic-2d-game-animation-stutter  
 
 https://gamedev.stackexchange.com/questions/140351/java-why-does-my-game-loop-stutter-randomly  
