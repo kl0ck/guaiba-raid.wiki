@@ -29,5 +29,7 @@ https://gamedev.stackexchange.com/questions/140351/java-why-does-my-game-loop-st
 
 https://stackoverflow.com/questions/43879256/how-can-i-make-a-smooth-animation-in-java-instead-of-a-stuttering  
 
+https://medium.com/@tglaiel/how-to-make-your-game-run-at-60fps-24c61210fe75  
+
 libGDX  
 https://libgdx.com/  
