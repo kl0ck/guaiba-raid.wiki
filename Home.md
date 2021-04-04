@@ -23,6 +23,8 @@ https://www.dreamincode.net/forums/topic/113451-java-game-actually-the-most-effi
 
 https://stackoverflow.com/questions/35979697/java-basic-2d-game-animation-stutter  
 
+https://stackoverflow.com/questions/55269052/game-loop-stuttering  
+
 https://gamedev.stackexchange.com/questions/140351/java-why-does-my-game-loop-stutter-randomly  
 
 https://stackoverflow.com/questions/43879256/how-can-i-make-a-smooth-animation-in-java-instead-of-a-stuttering  
