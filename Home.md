@@ -34,4 +34,7 @@ https://medium.com/@tglaiel/how-to-make-your-game-run-at-60fps-24c61210fe75
 libGDX  
 https://libgdx.com/  
 
+Lwjgl3 FPS oddities
+https://github.com/libgdx/libgdx/issues/5826  
+
 https://www.reddit.com/r/libgdx/comments/el3vyd/stuttering_image_moving_linearly/  
