@@ -40,3 +40,5 @@ https://github.com/libgdx/libgdx/issues/5826
 http://forum.lwjgl.org/index.php?topic=6582.0  
 
 https://www.reddit.com/r/libgdx/comments/el3vyd/stuttering_image_moving_linearly/  
+
+https://gafferongames.com/post/fix_your_timestep/  
