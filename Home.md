@@ -46,3 +46,6 @@ http://forum.lwjgl.org/index.php?topic=6582.0
 https://www.reddit.com/r/libgdx/comments/el3vyd/stuttering_image_moving_linearly/  
 
 https://gafferongames.com/post/fix_your_timestep/  
+
+My Experience Creating my First libGDX Game  
+https://medium.com/swlh/my-experience-creating-my-first-libgdx-game-985dbbc26724  
