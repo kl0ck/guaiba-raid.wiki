@@ -35,6 +35,9 @@ https://medium.com/@tglaiel/how-to-make-your-game-run-at-60fps-24c61210fe75
 libGDX  
 https://libgdx.com/  
 
+Stuttering when not running in fullscreen  
+https://github.com/libgdx/libgdx/issues/3405  
+
 Lwjgl3 FPS oddities  
 https://github.com/libgdx/libgdx/issues/5826  
 
